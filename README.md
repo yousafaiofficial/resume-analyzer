@@ -59,7 +59,7 @@ resume-analyzer/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-analyzer.git
+git clone https://github.com/yousafaiofficial/resume-analyzer.git
 cd resume-analyzer
 ```
 
